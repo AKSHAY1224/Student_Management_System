@@ -8,13 +8,19 @@ Perfect for beginners and excellent to showcase on your resume.
 
 ## 🚀 Features
 
-✔ Add Student  
-✔ View All Students  
-✔ Search Student by Roll Number  
-✔ Update Student Details  
-✔ Delete Student  
-✔ JDBC + MySQL Database Connectivity  
-✔ Modular Code (DAO + Model + Utility Classes)  
+Add Student  
+
+View All Students  
+
+Search Student by Roll Number  
+
+Update Student Details  
+
+Delete Student  
+
+JDBC + MySQL Database Connectivity  
+
+Modular Code (DAO + Model + Utility Classes)  
 
 ---
 

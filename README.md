@@ -19,19 +19,19 @@ Perfect for beginners and excellent to showcase on your resume.
 ---
 
 ## 🧱 Project Structure
-Student_Management_System/
-│
-├── src/
-│ ├── Main.java
-│ ├── model/
-│ │ └── Student.java
-│ ├── dao/
-│ │ └── StudentDAO.java
-│ ├── util/
-│ └── DBConnection.java
-│
-├── lib/
-│ └── mysql-connector-j-9.5.0.jar
+    Student_Management_System/
+    │
+    ├── src/
+    │ ├── Main.java
+    │ ├── model/
+    │ │ └── Student.java
+    │ ├── dao/
+    │ │ └── StudentDAO.java
+    │ ├── util/
+    │ └── DBConnection.java
+    │
+    ├── lib/
+    │ └── mysql-connector-j-9.5.0.jar
 
 ---
 
@@ -51,8 +51,11 @@ Student_Management_System/
 ---
 
 ## ▶ How to Run
+
 Open the project folder in VS Code
+
 Ensure MySQL is running
+
 Update database username & password in:
       
     src/util/DBConnection.java
@@ -79,14 +82,21 @@ Once connected successfully, you’ll see:
 
 ## 🛠 Technologies Used
 Java (JDK 17+)
+
 MySQL
+
 JDBC
+
 DAO Design Pattern
+
 VS Code (Java Extension Pack)
 
 ---
 
 ## 📌 Future Enhancements (If You Want to Add Later)
+
 Store email, phone number, gender, address
+
 Export students to CSV
+
 Add validation (marks must be 0–100, etc.)

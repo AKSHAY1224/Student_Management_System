@@ -2,7 +2,6 @@
 A simple and clean **Java Console Application** that performs complete **CRUD operations** using **MySQL** and **JDBC**.
 
 This project demonstrates core Java programming, database connectivity, object-oriented design, and clean code structuring (DAO pattern).  
-Perfect for beginners and excellent to showcase on your resume.
 
 ---
 
@@ -99,7 +98,7 @@ VS Code (Java Extension Pack)
 
 ---
 
-## 📌 Future Enhancements (If You Want to Add Later)
+## 📌 Future Enhancements
 
 Store email, phone number, gender, address
 
